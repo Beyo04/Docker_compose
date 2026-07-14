@@ -7,4 +7,4 @@ services:
   node-app:
     build: .
     ports:
-      - "4001:8081"
+      - "8000:8081"
